@@ -4,6 +4,7 @@
     "ignore": [
       "firebase.json",
       "README.md",
+      "media/**",
       "**/.*",
       "**/.*/**",
       "**/*.log",
